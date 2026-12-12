@@ -2,9 +2,14 @@
 
 **CompTIA A+ certified · Zandvoort, Netherlands**
 
-[CV (PDF)](cv/Kingsley-Otoo-CV.pdf) · [Windows 11 help desk scenarios (PDF)](portfolio/Help-Desk-Scenario-Portfolio.pdf) · [Remote Desktop case study](https://github.com/Tygun02/windows-it-support-lab/blob/main/docs/tickets/T002-RDP-Access-Denied-Group-Policy/README.md)
+[Verified Windows 11 domain join](https://github.com/Tygun02/windows-it-support-lab/blob/main/docs/tickets/T004-Domain-Join-Failure/README.md) · [CV (PDF)](cv/Kingsley-Otoo-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/kingsley-otoo-6aabb0273)
 
 I built a Windows 11 and Windows Server 2022 lab to investigate the kinds of issues a user brings to the help desk. My case notes explain what the user saw, what I checked and how I assessed the result.
+
+## Featured support cases
+
+1. [Windows 11 domain join](https://github.com/Tygun02/windows-it-support-lab/blob/main/docs/tickets/T004-Domain-Join-Failure/README.md) — I verified connectivity, retried the join and confirmed that a domain account could sign in.
+2. [Remote Desktop sign-in denied](https://github.com/Tygun02/windows-it-support-lab/blob/main/docs/tickets/T002-RDP-Access-Denied-Group-Policy/README.md) — I traced the refusal to the test account’s group membership and the applied deny policy. A post-change sign-in is pending.
 
 ## Inside the portfolio
 
